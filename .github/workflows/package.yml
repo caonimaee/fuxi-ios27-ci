@@ -59,6 +59,7 @@ jobs:
             tar xzf /tmp/fuxi-tree.tgz -C UniXNU-fuxi --strip-components=1
           fi
           python3 ci/.github/scripts/apply-8plus256.py --root UniXNU-fuxi
+          find UniXNU-fuxi -name '*.sh' -exec chmod +x {} + || true
           grep -n 'owned_memory_size\|first_lba\|last_lba\|size_mib' UniXNU-fuxi/board.toml
       - name: login vmm-present proc filter
         # Apple ID / FairPlay daemons must see a physical device. AMFI keeps reading
