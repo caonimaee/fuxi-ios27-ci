@@ -49,7 +49,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: caonimaee/UniXNU-fuxi
-          ref: a1acc4c8c795da818d0aa1107a75c44051be0c6e
+          ref: 3e1a0f43b00b5b2342b33c06827bae449c24fe2e
           path: UniXNU-fuxi
           submodules: recursive
       - uses: actions/checkout@v4
