@@ -48,8 +48,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: Mrioosts/UniXNU-fuxi
-          ref: 8e8c850fc80ddfcabb85925ecff11f0ac8a817e0
+          repository: caonimaee/UniXNU-fuxi
+          ref: a1acc4c8c795da818d0aa1107a75c44051be0c6e
           path: UniXNU-fuxi
           submodules: recursive
       - uses: actions/checkout@v4
