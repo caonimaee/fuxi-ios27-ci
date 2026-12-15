@@ -1,0 +1,11 @@
+name: probe15
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: macos-15
+    steps:
+      - run: |
+          sw_vers
+          xcodebuild -version
+          uname -m
